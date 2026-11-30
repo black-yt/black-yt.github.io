@@ -9,7 +9,7 @@
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://www.robbyant.com/"><b>Research Intern at the LingBot Team, Robbyant, Ant Group</b></a> \\
-*2026.06–Present* \\
+*2026.06–2026.12* \\
 Research Topics: Embodied AI, World Model, VLA \\
 Selected Work: [Dexterous Manipulation Project](https://black-yt.github.io/embodied-ai-projects/projects/project-01/)
 
