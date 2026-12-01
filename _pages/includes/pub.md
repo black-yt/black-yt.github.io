@@ -78,7 +78,7 @@
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://arxiv.org/pdf/2606.07591"><b>ResearchClawBench: A Benchmark for End-to-End Autonomous Scientific Research</b></a> \\
-*arXiv, 2026* \\
+*AAAI, 2027 (Accept)* \\
 **<span class="author-highlight">Wanghan Xu*</span>**, Shuo Li\*, Tianlin Ye, Qinglong Cao, Yixin Chen, Hengjian Gao ... (50 authors)\\
 [<a href="https://arxiv.org/pdf/2606.07591">arXiv</a>] [<a href="https://internscience.github.io/ResearchClawBench-Home/">Project Page</a>] [<a href="https://github.com/InternScience/ResearchClawBench">Code</a>] [<a href="https://huggingface.co/datasets/InternScience/ResearchClawBench">Dataset</a>]
 
@@ -173,7 +173,7 @@ Jiajie Jin ... (40 authors) \\
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://arxiv.org/pdf/2605.21951"><b>Dynamic Mixture of Latent Memories for Self-Evolving Agents</b></a> \\
-*arXiv, 2026* \\
+*AAAI, 2027 (Accept)* \\
 Dianzhi Yu, Vireo Zhang, Hongru Wang, Yanyu Chen, Minda Hu, **<span class="author-highlight">Wanghan Xu</span>**, Siki Chen, Philip Torr, Zhenfei Yin, Irwin King \\
 [<a href="https://arxiv.org/pdf/2605.21951">arXiv</a>]
 

@@ -1,6 +1,8 @@
 # <i class="fas fa-newspaper section-icon"></i> News
 
 {% capture news_items %}
+- *2026.12:* Our paper *[ResearchClawBench](https://internscience.github.io/ResearchClawBench-Home/)* was accepted at **AAAI 2027**.
+
 - *2026.11:* We released *[Sage-S2.1-Flash](https://internlm.github.io/Sage-S2.1-Flash/)*, a frontier multimodal agent model with **<span class="highlight-red">320B parameters</span>**, built for challenging scientific research.
 
 - *2026.11:* I was interviewed by [CCTV-13](https://tv.cctv.com/2026/11/04/VIDE4oxNZ2qi1xmzRdxa7k8B261104.shtml) about how large AI models achieve recursive self-improvement (RSI).
