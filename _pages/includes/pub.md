@@ -479,7 +479,7 @@ Yiheng Wang ... (38 authors)\\
 <a class=PaperTitle href="https://arxiv.org/pdf/2505.20740"><b>MSEarth: A Benchmark for Multimodal Scientific Comprehension of Earth Science</b></a> \\
 *ACL Main Conference, 2026 (Accept)* \\
 Xiangyu Zhao\*, **<span class="author-highlight">Wanghan Xu*</span>**, Bo Liu, Yuhao Zhou, Fenghua Ling, Ben Fei, Xiaoyu Yue, Lei Bai, Wenlong Zhang, Xiao-Ming Wu \\
-[<a href="https://arxiv.org/pdf/2505.20740">arXiv</a>] [<a href="https://github.com/xiangyu-mm/MSEarth">Code</a>] [<a href="https://huggingface.co/MSEarth-Data">Dataset</a>]
+[<a href="https://aclanthology.org/2026.acl-long.239.pdf">ACL Main Conference</a>] [<a href="https://arxiv.org/pdf/2505.20740">arXiv</a>] [<a href="https://github.com/xiangyu-mm/MSEarth">Code</a>] [<a href="https://huggingface.co/MSEarth-Data">Dataset</a>]
 
   </div>
 </div>
