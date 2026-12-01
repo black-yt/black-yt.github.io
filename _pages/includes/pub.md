@@ -213,7 +213,7 @@ Jingru Guo, Xiangyuan Xue, Lian Zhang, **<span class="author-highlight">Wanghan 
 <a class=PaperTitle href="https://arxiv.org/pdf/2606.04579"><b>Sci-PRM: A Tool Aware Process Reward Model for Scientific Reasoning Verification</b></a> \\
 *KDD, 2026 (Accept)* \\
 Xiangyu Zhao, Hengyuan Zhao, Yiheng Wang, **<span class="author-highlight">Wanghan Xu</span>**, Yuhao Zhou, Qinglong Cao, Zhiwang Zhou, Lei Bai, Wenlong Zhang, Xiao-Ming Wu \\
-[<a href="https://arxiv.org/pdf/2606.04579">arXiv</a>] [<a href="https://github.com/InternScience/Sci-PRM">Code</a>]
+[<a href="https://dl.acm.org/doi/epdf/10.1145/3770855.3818999">KDD</a>] [<a href="https://arxiv.org/pdf/2606.04579">arXiv</a>] [<a href="https://github.com/InternScience/Sci-PRM">Code</a>]
 
   </div>
 </div>
