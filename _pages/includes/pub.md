@@ -154,7 +154,7 @@ Jiahang Lin\*, Wanying Ren\*, **<span class="author-highlight">Wanghan Xu*</span
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://arxiv.org/pdf/2611.03178"><b>CoworkOS: Scaling Agent Coworkers for Real-world Automation</b></a> \\
-*arXiv, 2026* \\
+*Technical Report, 2026* \\
 Jiajie Jin ... (40 authors) \\
 [<a href="https://arxiv.org/pdf/2611.03178">arXiv</a>] [<a href="https://coworkos-ai.github.io/">Project Page</a>] [<a href="https://coworkos-ai.github.io/showcase.html">Demo Gallery</a>] [<a href="https://github.com/RUC-NLPIR/CoworkOS">Code</a>] [<a href="https://mp.weixin.qq.com/s/oWPhyARCHxUaNkgF60Os7w?scene=1">机器之心</a>]
 
@@ -192,9 +192,9 @@ Dianzhi Yu, Vireo Zhang, Hongru Wang, Yanyu Chen, Minda Hu, **<span class="autho
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://arxiv.org/pdf/2606.15872"><b>SciOrch: Learning to Orchestrate Expert LLMs for Solving Frontier Multimodal Scientific Reasoning Tasks</b></a> \\
-*EMNLP 2026 Findings* \\
+*EMNLP Findings, 2026 (Accept)* \\
 Jingru Guo, Xiangyuan Xue, Lian Zhang, **<span class="author-highlight">Wanghan Xu</span>**, Siki Chen, Philip Torr, Wanli Ouyang, Lei Bai, Zhenfei Yin \\
-[<a href="https://arxiv.org/pdf/2606.15872">arXiv</a>] [<a href="https://github.com/llexieguo/SciOrch">Code</a>]
+[<a href="https://aclanthology.org/2026.findings-emnlp.285.pdf">EMNLP Findings</a>] [<a href="https://arxiv.org/pdf/2606.15872">arXiv</a>] [<a href="https://github.com/llexieguo/SciOrch">Code</a>]
 
   </div>
 </div>
@@ -268,7 +268,7 @@ Yifan Zhou, Qihao Yang, Yan Li, Donggang Li, Xiru Hu, Hokin Deng, Ziyang Gong, X
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://arxiv.org/pdf/2603.25040"><b>Intern-S1-Pro: Scientific Multimodal Foundation Model at Trillion Scale</b></a> \\
-*arXiv, 2026* \\
+*Technical Report, 2026* \\
 Yicheng Zou ... (174 authors) \\
 [<a href="https://arxiv.org/pdf/2603.25040">arXiv</a>] [<a href="https://huggingface.co/internlm/Intern-S1-Pro">Model</a>] [<a href="https://github.com/InternLM/Intern-S1">Code</a>] [<a href="https://chat.intern-ai.org.cn/">Online Chat</a>]
 
@@ -287,7 +287,7 @@ Yicheng Zou ... (174 authors) \\
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://arxiv.org/pdf/2602.08990"><b>InternAgent-1.5: A Unified Agentic Framework for Long-Horizon Autonomous Scientific Discovery</b></a> \\
-*arXiv, 2026* \\
+*Technical Report, 2026* \\
 Shiyang Feng ... (57 authors) \\
 [<a href="https://arxiv.org/pdf/2602.08990">arXiv</a>] [<a href="https://huggingface.co/collections/InternScience/internagent">Hugging Face</a>] [<a href="https://github.com/InternScience/InternAgent">Code</a>] [<a href="https://discovery.intern-ai.org.cn/home">Website</a>]
 
@@ -306,7 +306,7 @@ Shiyang Feng ... (57 authors) \\
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://arxiv.org/pdf/2512.16969"><b>Probing Scientific General Intelligence of LLMs with Scientist-Aligned Workflows</b></a> \\
-*arXiv, 2025* \\
+*Technical Report, 2025* \\
 **<span class="author-highlight">Wanghan Xu</span>**, Yuhao Zhou, Yifan Zhou, Qinglong Cao, Shuo Li, Jia Bu ... (107 authors)\\
 [<a href="https://arxiv.org/pdf/2512.16969">arXiv</a>] [<a href="https://internscience.github.io/SGI-Page/">Project Page</a>] [<a href="https://github.com/InternScience/SGI-Bench">Code</a>] [<a href="https://huggingface.co/collections/InternScience/sgi-bench">Dataset</a>] [<a href="https://www.bilibili.com/video/BV16yqdBnE82/?share_source=copy_web&vd_source=7b9d898a8c3bbebf65c411956ed7f8ce">Talk</a>] [<a href="https://mp.weixin.qq.com/s/1AwFI-FdH5tk8Bii6RpZoA">量子位</a>]
 
@@ -363,7 +363,7 @@ Xiangru Tang\*, **<span class="author-highlight">Wanghan Xu*</span>**, Yujie Wan
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://arxiv.org/pdf/2508.21148"><b>A Survey of Scientific Large Language Models: From Data Foundations to Agent Frontiers</b></a> \\
-*arXiv, 2025* \\
+*Survey, 2025* \\
 Ming Hu, Chenglong Ma, Wei Li, **<span class="author-highlight">Wanghan Xu</span>**, Jiamin Wu, Jucheng Hu, Tianbin Li, Guohang Zhuang, Jiaqi Liu ... (103 authors) \\
 [<a href="https://arxiv.org/pdf/2508.21148">arXiv</a>] [<a href="https://github.com/open-sciencelab/Awesome-Scientific-Datasets-and-LLMs">Data</a>]
 
@@ -382,7 +382,7 @@ Ming Hu, Chenglong Ma, Wei Li, **<span class="author-highlight">Wanghan Xu</span
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://arxiv.org/pdf/2508.15763"><b>Intern-S1: A Scientific Multimodal Foundation Model</b></a> \\
-*arXiv, 2025* \\
+*Technical Report, 2025* \\
 Lei Bai ... (177 authors listed in alphabetical order by their last names) \\
 [<a href="https://arxiv.org/pdf/2508.15763">arXiv</a>] [<a href="https://huggingface.co/internlm/Intern-S1">Model</a>] [<a href="https://github.com/InternLM/Intern-S1">Code</a>] [<a href="https://chat.intern-ai.org.cn/">Online Chat</a>] [<a href="https://mp.weixin.qq.com/s/VLJsXz6xXOWU2s9NIQPqag">机器之心</a>]
 
@@ -439,9 +439,9 @@ Lei Bai ... (177 authors listed in alphabetical order by their last names) \\
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://arxiv.org/pdf/2512.22334"><b>SciEvalKit: An Open-source Evaluation Toolkit for Scientific General Intelligence</b></a> \\
-*Preprint, 2025* \\
+*arXiv, 2025* \\
 Yiheng Wang ... (38 authors)\\
-[<a href="https://arxiv.org/pdf/2512.22334">PDF</a>] [<a href="https://opencompass.org.cn/Intern-Discovery-Eval/rank">Project Page</a>] [<a href="https://github.com/InternScience/SciEvalKit">Code</a>] [<a href="https://huggingface.co/spaces/InternScience/SciEval-Leaderboard">Leaderboard</a>]
+[<a href="https://arxiv.org/pdf/2512.22334">arXiv</a>] [<a href="https://opencompass.org.cn/Intern-Discovery-Eval/rank">Project Page</a>] [<a href="https://github.com/InternScience/SciEvalKit">Code</a>] [<a href="https://huggingface.co/spaces/InternScience/SciEval-Leaderboard">Leaderboard</a>]
 
   </div>
 </div>
