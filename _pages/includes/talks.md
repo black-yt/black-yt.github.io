@@ -19,6 +19,22 @@ Tao Gui, **<span class="author-highlight">Wanghan Xu</span>** \\
   </div>
 </div>
 
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div class="paper-box-media">
+      <a href="{{ '/images/beijing-talk.png' | relative_url }}"><img src="{{ '/images/beijing-talk.png' | relative_url }}" alt="Poster for Wanghan Xu’s talk at the 2026 China AI Agent Conference in Beijing" width="100%" loading="lazy"></a>
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+
+<a class=PaperTitle href="https://mp.weixin.qq.com/s/Y0b7bwz4oSSZgwigpqaQEw"><b>Environment Synthesis for Training Agents in Recursive Self-Improvement (RSI)</b></a> \\
+*[智东西](https://zhidx.com/) & [智猩猩](https://course.zhidx.com/), 2026* \\
+**<span class="author-highlight">Wanghan Xu</span>** \\
+[<a href="https://mp.weixin.qq.com/s/Y0b7bwz4oSSZgwigpqaQEw">智猩猩</a>]
+
+  </div>
+</div>
+
 <div class='paper-box' data-core='true'>
   <div class='paper-box-image'>
     <div>

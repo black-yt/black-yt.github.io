@@ -1,6 +1,8 @@
 # <i class="fas fa-newspaper section-icon"></i> News
 
 {% capture news_items %}
+- *2026.12:* I will give a talk titled *[Environment Synthesis for Training Agents in Recursive Self-Improvement (RSI)](https://mp.weixin.qq.com/s/Y0b7bwz4oSSZgwigpqaQEw)* at the 2026 China AI Agent Conference in Beijing.
+
 - *2026.12:* Our paper *[ResearchClawBench](https://internscience.github.io/ResearchClawBench-Home/)* was accepted at **AAAI 2027**.
 
 - *2026.11:* We released *[Sage-S2.1-Flash](https://internlm.github.io/Sage-S2.1-Flash/)*, a frontier multimodal agent model with **<span class="highlight-red">320B parameters</span>**, built for challenging scientific research.
