@@ -87,25 +87,6 @@
 
 
 
-<div class='paper-box' data-core='false'>
-  <div class='paper-box-image'>
-    <div>
-      <!-- <div class="badge"></div> -->
-      <a href="/images/ALE.png"><img loading="lazy" data-src='/images/ALE.png' alt="Agents' Last Exam" width="1872" height="992"></a>
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-
-<a class=PaperTitle href="https://arxiv.org/pdf/2606.05405"><b>Agents' Last Exam</b></a> \\
-*arXiv, 2026* \\
-Yiyou Sun ... (379 authors) \\
-[<a href="https://arxiv.org/pdf/2606.05405">arXiv</a>] [<a href="https://agents-last-exam.org/">Website</a>] [<a href="https://github.com/rdi-berkeley/agents-last-exam">GitHub</a>] [<a href="https://agents-last-exam.org/leaderboard">Leaderboard</a>] [<a href="https://huggingface.co/agents-last-exam">Hugging Face</a>]
-
-  </div>
-</div>
-
-
-
 <div class='paper-box' data-core='true'>
   <div class='paper-box-image'>
     <div>
@@ -119,6 +100,25 @@ Yiyou Sun ... (379 authors) \\
 *arXiv, 2026* \\
 **<span class="author-highlight">Wanghan Xu</span>**, Yuhao Zhou, Hengyuan Zhao, Shuo Li, Dianzhi Yu, Zhenfei Yin, Yaowen Hu, Fengli Xu, Wanli Ouyang, Wenlong Zhang, Lei Bai \\
 [<a href="https://arxiv.org/pdf/2605.18799">arXiv</a>] [<a href="https://black-yt.github.io/ReCrit/">Project Page</a>] [<a href="https://github.com/black-yt/ReCrit">Code</a>]
+
+  </div>
+</div>
+
+
+
+<div class='paper-box' data-core='false'>
+  <div class='paper-box-image'>
+    <div>
+      <!-- <div class="badge"></div> -->
+      <a href="/images/ALE.png"><img loading="lazy" data-src='/images/ALE.png' alt="Agents' Last Exam" width="1872" height="992"></a>
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+
+<a class=PaperTitle href="https://arxiv.org/pdf/2606.05405"><b>Agents' Last Exam</b></a> \\
+*arXiv, 2026* \\
+Yiyou Sun ... (379 authors) \\
+[<a href="https://arxiv.org/pdf/2606.05405">arXiv</a>] [<a href="https://agents-last-exam.org/">Website</a>] [<a href="https://github.com/rdi-berkeley/agents-last-exam">GitHub</a>] [<a href="https://agents-last-exam.org/leaderboard">Leaderboard</a>] [<a href="https://huggingface.co/agents-last-exam">Hugging Face</a>]
 
   </div>
 </div>
