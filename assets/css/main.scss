@@ -66,7 +66,7 @@
   --seg-start:       #1a1a1a;
   --seg-end:         #333333;
   --seg-shadow:      rgba(0, 0, 0, 0.22);
-  --seg-inactive:    #888888;
+  --seg-inactive:    #686868;
   --seg-active-text: #ffffff;
   /* glow (ask-me-btn breathing animation) */
   --glow-rgb:        0, 0, 0;
@@ -90,7 +90,7 @@
   --seg-start:       #1c1208;
   --seg-end:         #3a2410;
   --seg-shadow:      rgba(28, 18, 8, 0.28);
-  --seg-inactive:    #8a7055;
+  --seg-inactive:    #806548;
   --seg-active-text: #ffffff;
   --glow-rgb:        180, 128, 40;
 }
@@ -113,7 +113,7 @@
   --seg-start:       #1a3654;
   --seg-end:         #1e4a7a;
   --seg-shadow:      rgba(26, 54, 84, 0.3);
-  --seg-inactive:    #6a8aaa;
+  --seg-inactive:    #496989;
   --seg-active-text: #ffffff;
   --glow-rgb:        38, 88, 155;
 }
@@ -136,7 +136,7 @@
   --seg-start:       #e8e6df;
   --seg-end:         #d0cec7;
   --seg-shadow:      rgba(232, 230, 223, 0.12);
-  --seg-inactive:    #666660;
+  --seg-inactive:    #a4a49e;
   --seg-active-text: #111110;
   --glow-rgb:        220, 210, 180;
 }
@@ -616,6 +616,31 @@ h1:before, .anchor:before {
     color: #000000;
 }
 
+.accepted-venue {
+    color: #b91c3c;
+    font-weight: 700;
+}
+
+[data-theme="dark"] .accepted-venue,
+[data-theme="dark"] .highlight-red {
+    color: #ff92a5;
+}
+
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+    @media screen and (forced-colors: none) {
+        .accepted-venue {
+            background-image: linear-gradient(105deg, #1459c7, #7935c8 45%, #c21962 85%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        [data-theme="dark"] .accepted-venue {
+            background-image: linear-gradient(105deg, #79caff, #c2a1ff 45%, #ff8eb3 85%);
+        }
+    }
+}
+
 /* Section heading icons */
 .section-icon {
     font-size: $section-icon-size;
@@ -946,6 +971,7 @@ body, #main {
 }
 
 .blog-meta {
+    color: var(--c-text);
     opacity: 0.75;
 }
 
@@ -1241,11 +1267,19 @@ body, #main {
         &:hover { color: #c8daf0; }
     }
 
+    .author-highlight { color: #ffffff; }
+
+    .blog-language .seg-btn.active { color: var(--seg-active-text); }
+
     .greedy-nav a:hover { color: #ffffff; }
 
     blockquote {
         border-left-color: #3a3a36;
         color: #b0aea8;
+    }
+
+    thead {
+        background-color: var(--c-bg-end);
     }
 
     table th, table td {

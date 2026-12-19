@@ -78,7 +78,7 @@
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://arxiv.org/pdf/2606.07591"><b>ResearchClawBench: A Benchmark for End-to-End Autonomous Scientific Research</b></a> \\
-*AAAI, 2027 (Accept)* \\
+<em class="accepted-venue">AAAI, 2027 (Accept)</em> \\
 **<span class="author-highlight">Wanghan Xu*</span>**, Shuo Li\*, Tianlin Ye, Qinglong Cao, Yixin Chen, Hengjian Gao ... (50 authors)\\
 [<a href="https://arxiv.org/pdf/2606.07591">arXiv</a>] [<a href="https://internscience.github.io/ResearchClawBench-Home/">Project Page</a>] [<a href="https://github.com/InternScience/ResearchClawBench">Code</a>] [<a href="https://huggingface.co/datasets/InternScience/ResearchClawBench">Dataset</a>]
 
@@ -192,7 +192,7 @@ Jiajie Jin ... (40 authors) \\
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://arxiv.org/pdf/2605.21951"><b>Dynamic Mixture of Latent Memories for Self-Evolving Agents</b></a> \\
-*AAAI, 2027 (Accept)* \\
+<em class="accepted-venue">AAAI, 2027 (Accept)</em> \\
 Dianzhi Yu, Vireo Zhang, Hongru Wang, Yanyu Chen, Minda Hu, **<span class="author-highlight">Wanghan Xu</span>**, Siki Chen, Philip Torr, Zhenfei Yin, Irwin King \\
 [<a href="https://arxiv.org/pdf/2605.21951">arXiv</a>]
 
@@ -211,7 +211,7 @@ Dianzhi Yu, Vireo Zhang, Hongru Wang, Yanyu Chen, Minda Hu, **<span class="autho
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://arxiv.org/pdf/2606.15872"><b>SciOrch: Learning to Orchestrate Expert LLMs for Solving Frontier Multimodal Scientific Reasoning Tasks</b></a> \\
-*EMNLP Findings, 2026 (Accept)* \\
+<em class="accepted-venue">EMNLP Findings, 2026 (Accept)</em> \\
 Jingru Guo, Xiangyuan Xue, Lian Zhang, **<span class="author-highlight">Wanghan Xu</span>**, Siki Chen, Philip Torr, Wanli Ouyang, Lei Bai, Zhenfei Yin \\
 [<a href="https://aclanthology.org/2026.findings-emnlp.285.pdf">EMNLP Findings</a>] [<a href="https://arxiv.org/pdf/2606.15872">arXiv</a>] [<a href="https://github.com/llexieguo/SciOrch">Code</a>]
 
@@ -230,7 +230,7 @@ Jingru Guo, Xiangyuan Xue, Lian Zhang, **<span class="author-highlight">Wanghan 
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://arxiv.org/pdf/2606.04579"><b>Sci-PRM: A Tool Aware Process Reward Model for Scientific Reasoning Verification</b></a> \\
-*KDD, 2026 (Accept)* \\
+<em class="accepted-venue">KDD, 2026 (Accept)</em> \\
 Xiangyu Zhao, Hengyuan Zhao, Yiheng Wang, **<span class="author-highlight">Wanghan Xu</span>**, Yuhao Zhou, Qinglong Cao, Zhiwang Zhou, Lei Bai, Wenlong Zhang, Xiao-Ming Wu \\
 [<a href="https://dl.acm.org/doi/epdf/10.1145/3770855.3818999">KDD</a>] [<a href="https://arxiv.org/pdf/2606.04579">arXiv</a>] [<a href="https://github.com/InternScience/Sci-PRM">Code</a>]
 
@@ -344,7 +344,7 @@ Shiyang Feng ... (57 authors) \\
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://openaccess.thecvf.com/content/ICCV2025/papers/Han_InfGen_A_Resolution-Agnostic_Paradigm_for_Scalable_Image_Synthesis_ICCV_2025_paper.pdf"><b>InfGen: A Resolution-Agnostic Paradigm for Scalable Image Synthesis</b></a> \\
-*ICCV, 2025 (Accept)* \\
+<em class="accepted-venue">ICCV, 2025 (Accept)</em> \\
 Tao Han, **<span class="author-highlight">Wanghan Xu</span>**, Junchao Gong, Xiaoyu Yue, Song Guo, Luping Zhou, Lei Bai \\
 [<a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Han_InfGen_A_Resolution-Agnostic_Paradigm_for_Scalable_Image_Synthesis_ICCV_2025_paper.pdf">ICCV</a>] [<a href="https://arxiv.org/pdf/2509.10441">arXiv</a>] [<a href="https://github.com/taohan10200/InfGen">Code</a>]
 
@@ -363,7 +363,7 @@ Tao Han, **<span class="author-highlight">Wanghan Xu</span>**, Junchao Gong, Xia
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://openreview.net/pdf?id=bGtmGTbmaz"><b>Eigen-Agent: Adaptive Multi-Agent Scientific Reasoning with Monitor-Based RAG</b></a> \\
-*ICLR, 2026 (Accept)* \\
+<em class="accepted-venue">ICLR, 2026 (Accept)</em> \\
 Xiangru Tang\*, **<span class="author-highlight">Wanghan Xu*</span>**, Yujie Wang\*, Zijie Guo\*, Daniel Shao, Jiapeng Chen, Cixuan Zhang, Ziyi Wang, Lixin Zhang, Guancheng Wan, Wenlong Zhang, Lei Bai, Zhenfei Yin, Philip Torr, Hanrui Wang, Di Jin \\
 [<a href="https://openreview.net/pdf?id=bGtmGTbmaz">ICLR</a>] [<a href="https://arxiv.org/pdf/2509.21193">arXiv</a>] [<a href="https://github.com/tangxiangru/Eigen-Agent">Code</a>] [<a href="https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247829247&idx=3&sn=958cd2958cab31c1885538f9caf7b5c0&chksm=e9f37ecd71b13373ca3c382c435b3a999ceb06d783d630aa0dede64ce43079daa5302a359062&mpshare=1&scene=24&srcid=0928F9AefT0tpiFVM4lWOzhb&sharer_shareinfo=462230b613cc7209451c5701a66d3b3e&sharer_shareinfo_first=f15603e48119a5960b8f603995f045d5#rd">量子位</a>] [<a href="https://www.bilibili.com/video/BV1own2zFEf7/?share_source=copy_web&vd_source=7b9d898a8c3bbebf65c411956ed7f8ce">BiliBili</a>]
 
@@ -477,7 +477,7 @@ Yiheng Wang ... (38 authors)\\
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://openreview.net/pdf?id=jyYE06FL8G"><b>EarthSE: A Benchmark Evaluating Earth Scientific Exploration Capability for Large Language Models</b></a> \\
-*ICLR, 2026 (Accept)* \\
+<em class="accepted-venue">ICLR, 2026 (Accept)</em> \\
 **<span class="author-highlight">Wanghan Xu</span>**, Xiangyu Zhao, Yuhao Zhou, Xiaoyu Yue, Ben Fei, Fenghua Ling, Wenlong Zhang, Lei Bai \\
 [<a href="https://openreview.net/pdf?id=jyYE06FL8G">ICLR</a>] [<a href="https://arxiv.org/pdf/2505.17139">arXiv</a>] [<a href="https://github.com/black-yt/EarthSE">Code</a>] [<a href="https://huggingface.co/ai-earth">Dataset</a>]
 
@@ -496,7 +496,7 @@ Yiheng Wang ... (38 authors)\\
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://arxiv.org/pdf/2505.20740"><b>MSEarth: A Benchmark for Multimodal Scientific Comprehension of Earth Science</b></a> \\
-*ACL Main Conference, 2026 (Accept)* \\
+<em class="accepted-venue">ACL Main Conference, 2026 (Accept)</em> \\
 Xiangyu Zhao\*, **<span class="author-highlight">Wanghan Xu*</span>**, Bo Liu, Yuhao Zhou, Fenghua Ling, Ben Fei, Xiaoyu Yue, Lei Bai, Wenlong Zhang, Xiao-Ming Wu \\
 [<a href="https://aclanthology.org/2026.acl-long.239.pdf">ACL Main Conference</a>] [<a href="https://arxiv.org/pdf/2505.20740">arXiv</a>] [<a href="https://github.com/xiangyu-mm/MSEarth">Code</a>] [<a href="https://huggingface.co/MSEarth-Data">Dataset</a>]
 
@@ -515,7 +515,7 @@ Xiangyu Zhao\*, **<span class="author-highlight">Wanghan Xu*</span>**, Bo Liu, Y
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://openreview.net/pdf?id=dkIXAbWuxO"><b>Earth-Agent: Unlocking the Full Landscape of Earth Observation with Agents</b></a> \\
-*ICLR, 2026 (Accept)* \\
+<em class="accepted-venue">ICLR, 2026 (Accept)</em> \\
 Peilin Feng, Zhutao Lv, Junyan Ye, Xiaolei Wang, Xinjie Huo, Jinhua Yu, **<span class="author-highlight">Wanghan Xu</span>**, Wenlong Zhang, Lei Bai, Conghui He, Weijia Li \\
 [<a href="https://openreview.net/pdf?id=dkIXAbWuxO">ICLR</a>] [<a href="https://arxiv.org/pdf/2509.23141">arXiv</a>] [<a href="https://opendatalab.github.io/Earth-Agent/">Project Page</a>] [<a href="https://github.com/opendatalab/Earth-Agent">Code</a>] [<a href="https://huggingface.co/datasets/Sssunset/Earth-Bench">Dataset</a>] [<a href="https://mp.weixin.qq.com/s/-rOj8w2Gv4Lf9baIJyoGoA">机器之心</a>]
 
@@ -534,7 +534,7 @@ Peilin Feng, Zhutao Lv, Junyan Ye, Xiaolei Wang, Xinjie Huo, Jinhua Yu, **<span 
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://openreview.net/pdf?id=3WnXsp72v6"><b>Omni-Weather: Unified Multimodal Foundation Model for Weather Generation and Understanding</b></a> \\
-*ICLR, 2026 (Accept)* \\
+<em class="accepted-venue">ICLR, 2026 (Accept)</em> \\
 Zhiwang Zhou, Yuandong Pu, Xuming He, Yidi Liu, Yixin Chen, Junchao Gong, Xiang Zhuang, **<span class="author-highlight">Wanghan Xu</span>**, Qinglong Cao, Shixiang Tang, Yihao Liu, Wenlong Zhang, Lei Bai \\
 [<a href="https://openreview.net/pdf?id=3WnXsp72v6">ICLR</a>] [<a href="https://arxiv.org/pdf/2512.21643">arXiv</a>] [<a href="https://github.com/Zhouzone/OmniWeather">Code</a>]
 
@@ -591,7 +591,7 @@ Zijie Guo, Jiong Wang, Xiaoyu Yue, Wangxu Wei, Zhe Jiang,**<span class="author-h
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://openreview.net/pdf/c5063c90468d1add5e95519d7384b996016532c3.pdf"><b>Align-DA: Align Score-based Atmospheric Data Assimilation with Multiple Preferences</b></a> \\
-*NeurIPS, 2025 (Accept)* \\
+<em class="accepted-venue">NeurIPS, 2025 (Accept)</em> \\
 Jing-An Sun, Hang Fan, Junchao Gong, Ben Fei, Kun Chen, Fenghua Ling, Wenlong Zhang, **<span class="author-highlight">Wanghan Xu</span>**, Li Yan, Pierre Gentine, Lei Bai \\
 [<a href="https://openreview.net/pdf/c5063c90468d1add5e95519d7384b996016532c3.pdf">NeurIPS</a>] [<a href="https://arxiv.org/pdf/2505.22008">arXiv</a>]
 
@@ -610,7 +610,7 @@ Jing-An Sun, Hang Fan, Junchao Gong, Ben Fei, Kun Chen, Fenghua Ling, Wenlong Zh
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://openreview.net/pdf?id=32JgYdTfT9"><b>DAWP: A Framework for Global Observation Forecasting via Data Assimilation and Weather Prediction in Satellite Observation Space</b></a> \\
-*NeurIPS, 2025 (Accept)* \\
+<em class="accepted-venue">NeurIPS, 2025 (Accept)</em> \\
 Junchao Gong, Jingyi Xu, Ben Fei, Fenghua Ling, Wenlong Zhang, Kun Chen, **<span class="author-highlight">Wanghan Xu</span>**, Weidong Yang, Xiaokang Yang, Lei Bai \\
 [<a href="https://openreview.net/pdf?id=32JgYdTfT9">NeurIPS</a>] [<a href="https://arxiv.org/pdf/2510.15978">arXiv</a>] [<a href="https://github.com/jasong-ovo/DAWP-NIPS25">Code</a>]
 
@@ -648,7 +648,7 @@ Jing-An Sun, Hang Fan, Ben Fei, Junchao Gong, Kun Chen, Fenghua Ling, Wenlong Zh
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://proceedings.neurips.cc/paper_files/paper/2024/file/298c3e32d7d402189444be2ff5d19979-Paper-Conference.pdf"><b>Generalizing Weather Forecast to Fine-grained Temporal Scales via Physics-AI Hybrid Modeling</b></a> \\
-*NeurIPS, 2024 (Accept)* \\
+<em class="accepted-venue">NeurIPS, 2024 (Accept)</em> \\
 **<span class="author-highlight">Wanghan Xu</span>**, Fenghua Ling, Wenlong Zhang, Tao Han, Hao Chen, Wanli Ouyang, Lei Bai \\
 [<a href="https://proceedings.neurips.cc/paper_files/paper/2024/file/298c3e32d7d402189444be2ff5d19979-Paper-Conference.pdf">NeurIPS</a>] [<a href="https://arxiv.org/pdf/2405.13796">arXiv</a>] [<a href="https://github.com/black-yt/WeatherGFT">Code</a>]
 
@@ -686,7 +686,7 @@ Jing-An Sun, Hang Fan, Ben Fei, Junchao Gong, Kun Chen, Fenghua Ling, Wenlong Zh
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://openreview.net/pdf?id=YuNFJSEkTi"><b>CasCast: Skillful High-resolution Precipitation Nowcasting via Cascaded Modelling</b></a> \\
-*ICML, 2024 (Accept)* \\
+<em class="accepted-venue">ICML, 2024 (Accept)</em> \\
 Junchao Gong, Lei Bai, Peng Ye, **<span class="author-highlight">Wanghan Xu</span>**, Na Liu, Jianhua Dai, Xiaokang Yang, Wanli Ouyang \\
 [<a href="https://openreview.net/pdf?id=YuNFJSEkTi">ICML</a>] [<a href="https://arxiv.org/pdf/2402.04290">arXiv</a>] [<a href="https://github.com/OpenEarthLab/CasCast">Code</a>]
 
@@ -781,7 +781,7 @@ Tao Han, Zhenghao Chen, Song Guo, **<span class="author-highlight">Wanghan Xu</s
   <div class='paper-box-text' markdown="1">
 
 <a class=PaperTitle href="https://ieeexplore.ieee.org/abstract/document/10229600"><b>MDP: Privacy-Preserving GNN Based on Matrix Decomposition and Differential Privacy</b></a> \\
-*JCC, 2023 (Accept)* \\
+<em class="accepted-venue">JCC, 2023 (Accept)</em> \\
 **<span class="author-highlight">Wanghan Xu</span>**, Bin Shi, Ao Liu, Jiqiang Zhang, Bo Dong \\
 [<a href="https://ieeexplore.ieee.org/abstract/document/10229600">JCC</a>]
 
