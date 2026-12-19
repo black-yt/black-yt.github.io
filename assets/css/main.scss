@@ -614,13 +614,16 @@ h1:before, .anchor:before {
 
 .author-highlight {
     color: #000000;
-    // The loaded Space Grotesk weights top out at 600 for both body and strong text.
+}
+
+// Space Grotesk is loaded only up to 600, so reinforce both highlights equally.
+.author-highlight, .accepted-venue {
+    font-weight: 900;
     -webkit-text-stroke: 0.025em currentColor;
 }
 
 .accepted-venue {
     color: #b91c3c;
-    font-weight: 700;
 }
 
 [data-theme="dark"] .accepted-venue,
@@ -638,6 +641,7 @@ h1:before, .anchor:before {
             -webkit-background-clip: text;
             background-clip: text;
             -webkit-text-fill-color: transparent;
+            -webkit-text-stroke-color: transparent;
         }
 
         [data-theme="dark"] .accepted-venue {
