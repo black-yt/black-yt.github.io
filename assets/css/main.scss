@@ -631,6 +631,9 @@ h1:before, .anchor:before {
 @supports (background-clip: text) or (-webkit-background-clip: text) {
     @media screen and (forced-colors: none) {
         .accepted-venue {
+            // Give italic glyphs room to overhang the gradient without shifting the text.
+            padding-inline: 0.18em;
+            margin-inline: -0.18em;
             background-image: linear-gradient(105deg, #1459c7, #7935c8 45%, #c21962 85%);
             -webkit-background-clip: text;
             background-clip: text;
