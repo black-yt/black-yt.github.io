@@ -614,6 +614,8 @@ h1:before, .anchor:before {
 
 .author-highlight {
     color: #000000;
+    // The loaded Space Grotesk weights top out at 600 for both body and strong text.
+    -webkit-text-stroke: 0.025em currentColor;
 }
 
 .accepted-venue {
