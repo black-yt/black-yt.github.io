@@ -125,10 +125,9 @@ Yiyou Sun ... (379 authors) \\
 
 
 
-<div class='paper-box' data-core='true'>
+<div class='paper-box' data-core='false'>
   <div class='paper-box-image'>
     <div>
-      <div class="badge core">Key Contributor</div>
       <a href="/images/RSI-Anything.png"><img loading="lazy" data-src='/images/RSI-Anything.png' alt="RSI-Anything framework overview" width="2179" height="873"></a>
     </div>
   </div>
